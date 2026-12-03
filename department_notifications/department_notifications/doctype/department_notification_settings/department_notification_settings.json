@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "creation": "2026-12-03 10:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "test_mode",
+  "test_email",
+  "create_default_rules"
+ ],
+ "fields": [
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable Notifications",
+   "default": "1"
+  },
+  {
+   "fieldname": "test_mode",
+   "fieldtype": "Check",
+   "label": "Test Mode",
+   "default": "1",
+   "description": "Send every mail to the Test Email only"
+  },
+  {
+   "fieldname": "test_email",
+   "fieldtype": "Data",
+   "label": "Test Email",
+   "options": "Email",
+   "depends_on": "test_mode"
+  },
+  {
+   "fieldname": "create_default_rules",
+   "fieldtype": "Button",
+   "label": "Create Default Rules"
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-03 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Department Notifications",
+ "name": "Department Notification Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "issingle": 1
+}
